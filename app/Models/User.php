@@ -21,7 +21,17 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'avatar'
     ];
+    public function petitions()
+    {
+        return $this->hasMany(Petition::class);
+    }
+    public function signPetitions()
+    {
+        return $this->belongsToMany(Petition::class, 'petition_user', 'user_id', 'petition_id')
+            ->withTimestamps();
+    }
 
     /**
      * The attributes that should be hidden for serialization.
@@ -45,4 +55,11 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    public function signedPetitions()
+    {
+        return $this->belongsToMany(Petition::class, 'petition_user')
+            ->withTimestamps();
+    }
+
+
 }

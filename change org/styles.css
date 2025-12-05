@@ -1,0 +1,205 @@
+
+:root {
+  --brand: #e4002b;
+  --texto: #766f81;
+  --fondo: #ffffff;
+}
+
+
+body {
+  color: var(--texto);
+  background-color: var(--fondo);
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+}
+
+
+.hero {
+  background-image: url('https://static.change.org/homepageV3/background-globe-sunrise.svg');
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  min-height: 80vh;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: center;
+  padding-top: 4rem;
+  padding-bottom: 2rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-top: 0 !important;
+}
+.lead.text-secondary.mb-4 {
+  font-size: 2rem;           
+  color: #3a3a3a;           
+  max-width: 640px;              
+  margin: 0 auto 2rem auto;       
+  line-height: 1.4;
+  text-align: center;
+}
+
+.navbar{
+    margin-bottom: 0 !important;
+}
+
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  
+}
+
+
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+.btn-brand {
+  background-color: var(--brand);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn-brand:hover {
+  background-color: #c10024;
+  color: #fff;
+}
+
+
+.btn-light-outline {
+  background-color: #fff;
+  color: var(--texto);
+  border: 1px solid #ccc;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-light-outline:hover {
+  background-color: var(--texto);
+  color: #fff;
+}
+
+
+.display-4.fw-bold.mb-3 {
+  font-size: 80px !important; /* 👈 más grande */
+  line-height: 1.1;
+  color: #222;
+  margin-bottom: 1rem;
+}
+.hero p.lead {
+  font-size: 1.3rem;
+  color: #444;
+}
+.hero-wrapper.position-relative{
+    background-image: url(https://static.change.org/homepageV3/background-globe-sunrise.svg);
+ background-repeat: no-repeat;
+ background-position: top center; 
+
+}
+.steps-section {
+  background-color: #e6f2ff; /* azul claro como el de la imagen */
+}
+
+
+.step-box {
+  background-color: #d8ecff;
+  border: 1px dashed #9cc2e5;   /* línea discontinua sutil */
+  border-radius: 6px;
+  position: relative;
+}
+
+
+.step-number {
+  background-color: #4a90e2;   /* azul corporativo */
+  color: #fff;
+  font-weight: 700;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 50%;
+  display: inline-block;
+  font-size: 1.2rem;
+}
+
+
+.step-box h5 {
+  color: #243b55;
+  font-size: 1.05rem;
+}
+
+
+.step-box p {
+  color: #5b6f82;
+  font-size: 0.95rem;
+}
+
+
+
+@media (max-width: 768px) {
+  .display-4.fw-bold.mb-3 {
+    font-size: 42px !important;
+  }
+  .hero {
+    height: 60vh;
+    padding: 2rem 1rem;
+  }
+  .btn-brand,
+  .btn-light-outline {
+    width: 100%;
+  }
+}
+
+
+.card-title {
+  font-weight: 600;
+  color: #333;
+}
+
+footer {
+  background-color: #fff;
+  border-top: 1px solid #e5e5e5;
+  color: var(--texto);
+}
+.display-1 {
+  font-size: 80px !important;
+  font-weight: 700 !important;
+}
+.floating-images {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+
+.float-img {
+  position: absolute;
+  text-align: center;
+}
+
+
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+}
+
+
+.badge-box {
+  background-color: #fff;
+  border-radius: 30px;
+  padding: 4px 10px;
+  margin-top: 5px;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
